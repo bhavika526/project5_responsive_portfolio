@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhavika | Responsive Portfolio</title>
+  <meta name="description" content="Responsive portfolio website of Bhavika, a web development learner.">
+  <meta name="theme-color" content="#1d2a44">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header with the logo, the menu button (mobile only) and the navigation -->
+  <header class="header">
+    <div class="header-inner">
+      <a class="logo" href="#home">Bhavika</a>
+
+      <!-- STEP 3: navigation toggle button. It is shown on mobile screens by style.css -->
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list">
+        <span class="bars" aria-hidden="true"></span>
+        <span class="toggle-text">Menu</span>
+      </button>
+
+      <nav class="nav" aria-label="Main navigation">
+        <ul class="nav-list" id="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Home: text on the left, picture on the right (desktop layout) -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Hello, I am Bhavika</p>
+          <h1>Web Development Learner</h1>
+          <p class="lead">I build clean, fast and responsive web pages with HTML, CSS and JavaScript.</p>
+          <div class="buttons">
+            <a class="button primary" href="#projects">View My Projects</a>
+            <a class="button secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <img class="portrait" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 360' width='360' height='360'%3E%3Crect width='360' height='360' fill='%23f2b705'/%3E%3Cellipse cx='180' cy='360' rx='120' ry='110' fill='%231d2a44'/%3E%3Crect x='160' y='215' width='40' height='50' fill='%23d6a078'/%3E%3Cellipse cx='180' cy='150' rx='75' ry='80' fill='%23261a16'/%3E%3Cellipse cx='180' cy='165' rx='60' ry='70' fill='%23e8b88a'/%3E%3Cpath d='M112 130 A68 60 0 0 1 248 130 Z' fill='%23261a16'/%3E%3Ccircle cx='152' cy='167' r='7' fill='%23261a16'/%3E%3Ccircle cx='208' cy='167' r='7' fill='%23261a16'/%3E%3Cpath d='M155 195 Q180 222 205 195' fill='none' stroke='%23783232' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E"
+             width="360" height="360"
+             alt="Illustrated portrait of Bhavika: a smiling person with dark hair wearing a navy top, on a gold background.">
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div>
+          <h2>About Me</h2>
+          <p>
+            I am learning web development through the SkillPilots program. I enjoy
+            turning an idea into a web page that looks good and works well on every
+            screen, from a large monitor to a small phone.
+          </p>
+          <p>
+            Every project I build teaches me something new about layout, design and code.
+          </p>
+        </div>
+        <ul class="facts">
+          <li><strong>Learning:</strong> HTML, CSS and JavaScript</li>
+          <li><strong>Program:</strong> SkillPilots</li>
+          <li><strong>Focus:</strong> Responsive design</li>
+          <li><strong>Tools:</strong> Git and GitHub</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section alt" id="skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="skills">
+          <li><h3>HTML5</h3><p>Semantic, well-structured pages.</p></li>
+          <li><h3>CSS3</h3><p>Grid, Flexbox and animations.</p></li>
+          <li><h3>JavaScript</h3><p>Interactive features and menus.</p></li>
+          <li><h3>Responsive Design</h3><p>Layouts for every screen size.</p></li>
+          <li><h3>Git and GitHub</h3><p>Version control and publishing.</p></li>
+          <li><h3>Accessibility</h3><p>Pages that everyone can use.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <ul class="cards">
+
+        <li class="card">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 300' width='480' height='300'%3E%3Crect width='480' height='300' fill='%23f3f5fa'/%3E%3Crect width='480' height='62' fill='%231d2a44'/%3E%3Crect x='20' y='20' width='80' height='22' rx='5' fill='%23ffffff'/%3E%3Crect x='250' y='24' width='40' height='14' rx='4' fill='%23c8d0e4'/%3E%3Crect x='310' y='24' width='40' height='14' rx='4' fill='%23c8d0e4'/%3E%3Crect x='370' y='24' width='40' height='14' rx='4' fill='%23c8d0e4'/%3E%3Crect x='425' y='24' width='40' height='14' rx='4' fill='%23c8d0e4'/%3E%3Crect x='20' y='86' width='440' height='110' rx='8' fill='%233b4f87'/%3E%3Crect x='150' y='112' width='180' height='20' rx='5' fill='%23ffffff'/%3E%3Crect x='160' y='146' width='160' height='14' rx='5' fill='%23c8d0e4'/%3E%3Crect x='195' y='170' width='90' height='20' rx='6' fill='%23f2b705'/%3E%3Crect x='40' y='222' width='400' height='10' rx='5' fill='%23d6dceb'/%3E%3Crect x='40' y='246' width='400' height='10' rx='5' fill='%23d6dceb'/%3E%3Crect x='40' y='270' width='400' height='10' rx='5' fill='%23d6dceb'/%3E%3C/svg%3E"
+               width="480" height="300"
+               alt="Wireframe of the responsive header project: a navy navigation bar with a logo on the left and four links on the right, above a blue banner with a gold button.">
+          <div class="card-body">
+            <h3>Responsive Header</h3>
+            <p>A navigation bar that adapts to desktop, tablet and mobile screens.</p>
+          </div>
+        </li>
+
+        <li class="card">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 300' width='480' height='300'%3E%3Crect width='480' height='300' fill='%23eef1f7'/%3E%3Crect x='110' y='20' width='260' height='262' rx='12' fill='%23ffffff' stroke='%23ccd2e0' stroke-width='2'/%3E%3Crect x='150' y='40' width='180' height='18' rx='5' fill='%231d2a44'/%3E%3Crect x='140' y='74' width='200' height='34' rx='6' fill='%23ffffff' stroke='%23a0aac3' stroke-width='2'/%3E%3Crect x='140' y='124' width='200' height='34' rx='6' fill='%23fff5f5' stroke='%23d93025' stroke-width='3'/%3E%3Crect x='140' y='163' width='150' height='5' rx='2' fill='%23d93025'/%3E%3Crect x='140' y='184' width='200' height='34' rx='6' fill='%23ffffff' stroke='%23a0aac3' stroke-width='2'/%3E%3Crect x='140' y='238' width='200' height='30' rx='6' fill='%231d2a44'/%3E%3C/svg%3E"
+               width="480" height="300"
+               alt="Wireframe of the registration form project: a white card with three text fields, one outlined in red with an error message, and a navy submit button.">
+          <div class="card-body">
+            <h3>Registration Form</h3>
+            <p>A styled form with HTML5 validation and clear error messages.</p>
+          </div>
+        </li>
+
+        <li class="card">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 300' width='480' height='300'%3E%3Crect width='480' height='300' fill='%23ffffff'/%3E%3Crect x='240' width='240' height='300' fill='%2312172b'/%3E%3Crect x='24' y='50' width='176' height='14' rx='6' fill='%2396a0b9'/%3E%3Crect x='24' y='80' width='176' height='14' rx='6' fill='%2396a0b9'/%3E%3Crect x='24' y='110' width='176' height='14' rx='6' fill='%2396a0b9'/%3E%3Crect x='24' y='150' width='176' height='80' rx='8' fill='%23e1e5f0'/%3E%3Crect x='280' y='50' width='176' height='14' rx='6' fill='%2396a0c8'/%3E%3Crect x='280' y='80' width='176' height='14' rx='6' fill='%2396a0c8'/%3E%3Crect x='280' y='110' width='176' height='14' rx='6' fill='%2396a0c8'/%3E%3Crect x='280' y='150' width='176' height='80' rx='8' fill='%232c365c'/%3E%3Crect x='198' y='118' width='84' height='50' rx='25' fill='%23f2b705'/%3E%3Ccircle cx='257' cy='143' r='19' fill='%23ffffff'/%3E%3C/svg%3E"
+               width="480" height="300"
+               alt="Wireframe of the theme switcher project: the screen split into a light half and a dark half, with a gold toggle switch in the middle.">
+          <div class="card-body">
+            <h3>Theme Switcher</h3>
+            <p>A light and dark theme that uses CSS variables and a hidden checkbox.</p>
+          </div>
+        </li>
+
+        <li class="card">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 300' width='480' height='300'%3E%3Crect width='480' height='300' fill='%23ffffff'/%3E%3Crect x='24' y='24' width='136' height='120' rx='8' fill='%23ffb75e'/%3E%3Crect x='172' y='24' width='136' height='120' rx='8' fill='%237da0d7'/%3E%3Crect x='320' y='24' width='136' height='120' rx='8' fill='%2350aad2'/%3E%3Crect x='24' y='156' width='136' height='120' rx='8' fill='%2378aa7d'/%3E%3Crect x='172' y='156' width='136' height='120' rx='8' fill='%23e69664'/%3E%3Crect x='320' y='156' width='136' height='120' rx='8' fill='%2332326e'/%3E%3C/svg%3E"
+               width="480" height="300"
+               alt="Wireframe of the image gallery project: a grid of six colorful tiles arranged in three columns and two rows.">
+          <div class="card-body">
+            <h3>Image Gallery</h3>
+            <p>A gallery that filters pictures by category with JavaScript.</p>
+          </div>
+        </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section alt contact" id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>See all of my work and get in touch through GitHub.</p>
+        <a class="button primary" href="https://github.com/bhavika526" target="_blank" rel="noopener"
+           aria-label="GitHub profile of Bhavika (opens in a new tab)">GitHub Profile</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Bhavika. Built for the SkillPilots program.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
